@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest tests/test_curves.py tests/test_sabr.py -v --tb=short)",
+      "Bash(pip install *)",
+      "Bash(python3 -m pip install pytest -q)",
+      "Bash(python3 -m pytest tests/test_curves.py tests/test_sabr.py -v --tb=short)",
+      "Bash(python3 -m pytest tests/test_sabr.py -v --tb=short)",
+      "Bash(python3 -m pytest tests/test_hull_white.py -v --tb=short)",
+      "Bash(python3 -m pytest tests/test_swaption.py -v --tb=short)",
+      "Bash(python3 -m pytest tests/ -v)"
+    ]
+  }
+}
